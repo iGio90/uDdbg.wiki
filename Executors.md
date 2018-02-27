@@ -1,4 +1,4 @@
-if you are familiar with GDB, the executors are something very similar to ```commands``` for the GNU debugger. they basically allows you to avoid cyclic and redundant tasks. Here is a very quick example of an executor to give you a better idea:
+If you are familiar with GDB, the executors are something very similar to ```commands``` for the GNU debugger. They basically allows you to avoid cyclic and redundant tasks. Here is a very quick example of an executor to give you a better idea:
 
 ```
 $> ex new
@@ -26,3 +26,4 @@ mapped 1024 at 0x10000
 ....
 ```
 
+Executors are saved and read later as normal text files, so, they can be manually modified with easy in case of errors.
