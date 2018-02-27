@@ -20,4 +20,16 @@ or:
 
 Once you are arrived here, you are ready to take a look at the command list. Simply type ```help``` inside uDdbg or ```help command_name``` to get additional info about a speicific command.
 
+``help memory``
+
+    Help for: memory
+    memory operations
+    usage: memory [dump|read|write] [...]
+
+    command    short    usage
+    ---------  -------  ----------------------------------------------------
+    dump       d        memory dump *offset *length *file_path
+    read       r        memory read *offset *length [format: h|i]
+    write      w        memory write *offset *hex_payload
+
 # Have fun!
