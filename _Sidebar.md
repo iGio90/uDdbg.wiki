@@ -1,2 +1,10 @@
 # Commands
-* [test](ttttt)
+* [assemble](#)
+* [breakpoint](#)
+* [configs](#)
+* [continue](#)
+* [delete](#)
+* [disassemble](#)
+* [executors](#)
+* [help](#)
+* [load](#)
