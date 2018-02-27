@@ -18,6 +18,6 @@ or:
 
 ```mem r 0x5000*2 +64*2```
 
-Once you are arrived here, you are ready to take a look at the commands in the right column!
+Once you are arrived here, you are ready to take a look at the [commands list](https://github.com/iGio90/uDdbg/wiki/Commands) to check some examples.
 
 # Have fun!
