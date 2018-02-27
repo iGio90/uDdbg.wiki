@@ -7,10 +7,15 @@ Unicorn DOPE Debugger is a tool that extend the functionality of the epic Unicor
 The structure of the project, designed together with @rEDSAMK, is with plug-and-play modules. Each module have a set of commands with lot of shortcuts to reduce timings (obviously once you are familiar with the tool, but that's pretty easy). 
 
 Taking in example an available command: 
+
 ```memory read 0x10000 128``` 
+
 the same result can be achieved with: 
+
 ```m r 0x10000 64+64```
+
 or:
+
 ```mem r 0x5000*2 +64*2```
 
 Once you are arrived here, you are ready to take a look at the commands in the right column!
